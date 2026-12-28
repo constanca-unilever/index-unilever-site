@@ -16,9 +16,9 @@ Tudo o que está aqui aparece no site. Não é preciso mais nada: nem programas,
 
 ## Contas e acessos
 
-- O site está alojado no **Netlify**: https://app.netlify.com — entrar com `Constanca.veloso@unilever.com`.
-- O código do site está no **GitHub**: https://github.com — entrar com `Constanca.veloso@unilever.com`.
-- As palavras-passe são da equipa: foram mostradas uma vez através de um link seguro e devem ficar no gestor de palavras-passe da empresa.
+- O site está alojado no **Netlify**: https://app.netlify.com — entrar com o email de trabalho da equipa responsável pelo site.
+- O código do site está no **GitHub**: https://github.com — entrar com o mesmo email.
+- As palavras-passe são da equipa: foram mostradas uma vez através de um link seguro e ficam guardadas no gestor de palavras-passe da empresa. Este repositório não contém nenhuma palavra-passe.
 - Quem tiver estes dois acessos consegue gerir tudo. Não é preciso mais nenhuma ferramenta nem mais ninguém.
 
 ## O que há neste repositório
